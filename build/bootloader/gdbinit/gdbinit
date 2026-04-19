@@ -1,0 +1,2 @@
+source /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/gdbinit/symbols
+source /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/gdbinit/connect

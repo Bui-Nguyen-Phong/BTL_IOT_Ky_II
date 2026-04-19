@@ -1,0 +1,116 @@
+Command: ninja flash
+[1/12] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/buzzle.c.obj
+[2/12] Performing build step for 'bootloader'
+[1/1] cd /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/esp-idf/esptool_py && /home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/phong/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/bootloader.bin
+Bootloader binary size 0x66c0 bytes. 0x940 bytes (8%) free.
+[3/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app_ntc.c.obj
+In file included from /home/phong/esp/esp-idf/Bai_tap_lon_IoT/main/app_ntc.c:3:
+/home/phong/esp/esp-idf/components/driver/deprecated/driver/adc.h:19:2: warning: #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively" [-Wcpp]
+   19 | #warning "legacy adc driver is deprecated, please migrate to use esp_adc/adc_oneshot.h and esp_adc/adc_continuous.h for oneshot mode and continuous mode drivers respectively"
+      |  ^~~~~~~
+/home/phong/esp/esp-idf/Bai_tap_lon_IoT/main/app_ntc.c: In function 'ntc_init':
+/home/phong/esp/esp-idf/Bai_tap_lon_IoT/main/app_ntc.c:30:5: warning: 'ADC_ATTEN_DB_11' is deprecated [-Wdeprecated-declarations]
+   30 |     adc1_config_channel_atten(NTC_CHANNEL1, ADC_ATTEN_DB_11);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/phong/esp/esp-idf/components/driver/deprecated/driver/adc_types_legacy.h:8,
+                 from /home/phong/esp/esp-idf/components/driver/deprecated/driver/adc.h:15:
+/home/phong/esp/esp-idf/components/hal/include/hal/adc_types.h:52:5: note: declared here
+   52 |     ADC_ATTEN_DB_11 __attribute__((deprecated)) = ADC_ATTEN_DB_12,  ///<This is deprecated, it behaves the same as `ADC_ATTEN_DB_12`
+      |     ^~~~~~~~~~~~~~~
+/home/phong/esp/esp-idf/Bai_tap_lon_IoT/main/app_ntc.c:31:5: warning: 'ADC_ATTEN_DB_11' is deprecated [-Wdeprecated-declarations]
+   31 |     adc1_config_channel_atten(NTC_CHANNEL2, ADC_ATTEN_DB_11);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/phong/esp/esp-idf/components/hal/include/hal/adc_types.h:52:5: note: declared here
+   52 |     ADC_ATTEN_DB_11 __attribute__((deprecated)) = ADC_ATTEN_DB_12,  ///<This is deprecated, it behaves the same as `ADC_ATTEN_DB_12`
+      |     ^~~~~~~~~~~~~~~
+/home/phong/esp/esp-idf/Bai_tap_lon_IoT/main/app_ntc.c:32:5: warning: 'ADC_ATTEN_DB_11' is deprecated [-Wdeprecated-declarations]
+   32 |     adc1_config_channel_atten(NTC_CHANNEL3, ADC_ATTEN_DB_11);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/phong/esp/esp-idf/components/hal/include/hal/adc_types.h:52:5: note: declared here
+   52 |     ADC_ATTEN_DB_11 __attribute__((deprecated)) = ADC_ATTEN_DB_12,  ///<This is deprecated, it behaves the same as `ADC_ATTEN_DB_12`
+      |     ^~~~~~~~~~~~~~~
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/main.c.obj
+[5/10] Linking C static library esp-idf/main/libmain.a
+[6/10] Generating esp-idf/esp_system/ld/sections.ld
+[7/10] Linking CXX executable project_hoc_ki_2.elf
+[8/10] Generating binary image from built executable
+esptool.py v4.12.dev1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/project_hoc_ki_2.bin
+[9/10] cd /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/esp-idf/esptool_py && /home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/phong/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/partition_table/partition-table.bin /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/project_hoc_ki_2.bin
+project_hoc_ki_2.bin binary size 0xef620 bytes. Smallest app partition is 0x100000 bytes. 0x109e0 bytes (6%) free.
+[9/10] cd /home/phong/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/phong/esp/esp-idf -D "SERIAL_TOOL=/home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python;;/home/phong/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/phong/esp/esp-idf/Bai_tap_lon_IoT/build -P /home/phong/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 project_hoc_ki_2.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.12.dev1
+Serial port /dev/ttyUSB0
+Connecting..............
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: b0:cb:d8:cf:43:a8
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000fffff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26304 bytes to 16553...
+Writing at 0x00001000... (50 %)
+Writing at 0x000075e1... (100 %)
+Wrote 26304 bytes (16553 compressed) at 0x00001000 in 0.5 seconds (effective 394.5 kbit/s)...
+Hash of data verified.
+Compressed 980512 bytes to 627618...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001ce3b... (5 %)
+Writing at 0x000267ed... (7 %)
+Writing at 0x0002b527... (10 %)
+Writing at 0x000305eb... (12 %)
+Writing at 0x00035fbd... (15 %)
+Writing at 0x0003e04a... (17 %)
+Writing at 0x00048175... (20 %)
+Writing at 0x0004dab5... (23 %)
+Writing at 0x000539be... (25 %)
+Writing at 0x00059600... (28 %)
+Writing at 0x0005f1c8... (30 %)
+Writing at 0x00065243... (33 %)
+Writing at 0x0006accf... (35 %)
+Writing at 0x00070838... (38 %)
+Writing at 0x0007654b... (41 %)
+Writing at 0x0007c12f... (43 %)
+Writing at 0x00081d99... (46 %)
+Writing at 0x00087a9c... (48 %)
+Writing at 0x0008e0fc... (51 %)
+Writing at 0x00093cd6... (53 %)
+Writing at 0x00099c48... (56 %)
+Writing at 0x0009f34d... (58 %)
+Writing at 0x000a491f... (61 %)
+Writing at 0x000aa2f3... (64 %)
+Writing at 0x000afe90... (66 %)
+Writing at 0x000b56b1... (69 %)
+Writing at 0x000bad04... (71 %)
+Writing at 0x000c086f... (74 %)
+Writing at 0x000c6576... (76 %)
+Writing at 0x000cbeb1... (79 %)
+Writing at 0x000d1b83... (82 %)
+Writing at 0x000d77b7... (84 %)
+Writing at 0x000dd0b5... (87 %)
+Writing at 0x000e5eef... (89 %)
+Writing at 0x000ec038... (92 %)
+Writing at 0x000f22a0... (94 %)
+Writing at 0x000f815b... (97 %)
+Writing at 0x000fd4f5... (100 %)
+Wrote 980512 bytes (627618 compressed) at 0x00010000 in 15.1 seconds (effective 518.4 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 1539.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

@@ -1,0 +1,726 @@
+Command: /home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/phong/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/project_hoc_ki_2.elf /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/bootloader.elf -m '/home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python' '/home/phong/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6384
+load:0x40078000,len:15916
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Apr 10 2026 17:33:31[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=31a38h (203320) map[0m
+[0;32mI (156) esp_image: segment 1: paddr=00041a60 vaddr=3ffb0000 size=04324h ( 17188) load[0m
+[0;32mI (162) esp_image: segment 2: paddr=00045d8c vaddr=40080000 size=0a28ch ( 41612) load[0m
+[0;32mI (179) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a14c0h (660672) map[0m
+[0;32mI (405) esp_image: segment 4: paddr=000f14e8 vaddr=4008a28c size=0e7dch ( 59356) load[0m
+[0;32mI (428) esp_image: segment 5: paddr=000ffccc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (440) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (440) boot: Disabling RNG early entropy source...[0m
+[0;32mI (451) cpu_start: Multicore app[0m
+[0;32mI (459) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (459) cpu_start: Pro cpu start user code[0m
+[0;32mI (459) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (461) app_init: Application information:[0m
+[0;32mI (465) app_init: Project name:     project_hoc_ki_2[0m
+[0;32mI (470) app_init: App version:      v5.5.2[0m
+[0;32mI (473) app_init: Compile time:     Apr 10 2026 17:32:59[0m
+[0;32mI (479) app_init: ELF file SHA256:  b1542911e...[0m
+[0;32mI (483) app_init: ESP-IDF:          v5.5.2[0m
+[0;32mI (487) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (491) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (495) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (499) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (505) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (510) heap_init: At 3FFB9188 len 00026E78 (155 KiB): DRAM[0m
+[0;32mI (515) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (520) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (526) heap_init: At 40098A68 len 00007598 (29 KiB): IRAM[0m
+[0;32mI (533) spi_flash: detected chip: generic[0m
+[0;32mI (535) spi_flash: flash io: dio[0m
+[0;33mW (538) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (550) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (558) main_task: Started on CPU0[0m
+[0;32mI (568) main_task: Calling app_main()[0m
+[0;32mI (588) Main: NVS Flash initialized successfully[0m
+[0;32mI (588) Main: Queues created successfully[0m
+[0;32mI (588) wifi: ESP_WIFI_MODE_STA[0m
+[0;32mI (598) wifi:wifi driver task: 3ffc1324, prio:23, stack:6656, core=0[0m
+[0;32mI (608) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (608) wifi:wifi certification version: v7.0[0m
+[0;32mI (608) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formatting: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (618) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (628) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (638) wifi:Init static rx buffer num: 10[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (638) wifi_init: rx ba win: 6[0m
+[0;32mI (648) wifi_init: accept mbox: 6[0m
+[0;32mI (648) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp tx win: 5760[0m
+[0;32mI (658) wifi_init: tcp rx win: 5760[0m
+[0;32mI (658) wifi_init: tcp mss: 1440[0m
+[0;32mI (668) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (668) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (678) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (758) wifi:mode : sta (b0:cb:d8:cf:43:a8)[0m
+[0;32mI (758) wifi:enable tsf[0m
+[0;32mI (768) wifi: wifi_init_sta finished.[0m
+[0;32mI (768) SSD1306: New i2c driver is used[0m
+[0;32mI (768) SSD1306: OLED configured successfully[0m
+[0;32mI (778) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (788) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (798) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (808) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (828) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (838) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (838) wifi: Dang thu ket noi lai lan 1...[0m
+[0;32mI (838) wifi: Ket noi toi AP that bai[0m
+[0;32mI (868) DISPLAY: OLED initialized[0m
+[0;32mI (868) NTC: ADC: 1661 | V: 1.339 | R: 6824.16 | Temp: 33.85 C[0m
+[0;32mI (868) NTC: ADC: 1699 | V: 1.369 | R: 7090.99 | Temp: 32.94 C[0m
+[0;32mI (878) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (878) TAG: Temp1: 33.85 C, Temp2: 32.94 C, Temp3: 32.66 C[0m
+[1;31mE (888) mqtt_client: Client was not initialized[0m
+[0;32mI (888) mqtt: Published telemetry ntc: {"temperature1": 33.85, "temperature2": 32.94, "temperature3": 32.66}[0m
+[0;32mI (898) Main: Application started successfully[0m
+[0;32mI (898) main_task: Returned from app_main()[0m
+[0;32mI (3258) wifi: Dang thu ket noi lai lan 2...[0m
+[0;32mI (3258) wifi: Ket noi toi AP that bai[0m
+[0;32mI (3298) wifi:new:<6,0>, old:<6,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3298) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3308) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3318) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3348) wifi:connected with A17, aid = 1, channel 6, BW20, bssid = a6:36:c0:cd:36:f2[0m
+[0;32mI (3348) wifi:security: WPA2-PSK, phy: bgn, rssi: -40[0m
+[0;32mI (3348) wifi:pm start, type: 1[0m
+
+[0;32mI (3348) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3358) wifi:<ba-add>idx:0 (ifx:0, a6:36:c0:cd:36:f2), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3398) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3398) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (4408) esp_netif_handlers: sta ip: 192.168.222.13, mask: 255.255.255.0, gw: 192.168.222.246[0m
+[0;32mI (4408) wifi: Da nhan IP:192.168.222.13[0m
+[0;32mI (4408) wifi: Co IP roi, bat dau ket noi MQTT lan dau tien...[0m
+[0;32mI (4408) mqtt: Device ID: sensor_CF43A8[0m
+[0;32mI (4418) mqtt: SUB topic: iot/sensor_CF43A8/buzzle_cmd[0m
+[0;32mI (4418) mqtt: PUB topic: iot/sensor_CF43A8/temperature[0m
+[0;32mI (4428) mqtt: Other event id:7[0m
+[0;32mI (5358) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (5888) NTC: ADC: 1671 | V: 1.347 | R: 6893.56 | Temp: 33.61 C[0m
+[0;32mI (5888) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (5888) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (5888) TAG: Temp1: 33.61 C, Temp2: 32.66 C, Temp3: 32.61 C[0m
+[0;32mI (5998) DISPLAY: OLED updated with temperatures: 33.61, 32.66, 32.61[0m
+[0;32mI (6878) mqtt: MQTT_EVENT_CONNECTED[0m
+[0;32mI (6888) mqtt: Subscribed to command topic: iot/sensor_CF43A8/buzzle_cmd, msg_id=30934[0m
+[0;32mI (7288) mqtt: MQTT_EVENT_SUBSCRIBED, msg_id=30934[0m
+[0;32mI (7298) mqtt: sent publish successful, msg_id=0[0m
+[0;32mI (10898) NTC: ADC: 1651 | V: 1.330 | R: 6755.32 | Temp: 34.10 C[0m
+[0;32mI (10898) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (10898) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (10898) TAG: Temp1: 34.10 C, Temp2: 32.75 C, Temp3: 32.63 C[0m
+[0;32mI (10908) mqtt: Published telemetry ntc: {"temperature1": 34.10, "temperature2": 32.75, "temperature3": 32.63}[0m
+[0;32mI (11178) mqtt: MQTT_EVENT_PUBLISHED, msg_id=33554[0m
+[0;32mI (15908) NTC: ADC: 1668 | V: 1.344 | R: 6872.68 | Temp: 33.69 C[0m
+[0;32mI (15908) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (15908) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (15908) TAG: Temp1: 33.69 C, Temp2: 32.70 C, Temp3: 32.63 C[0m
+[0;32mI (16018) DISPLAY: OLED updated with temperatures: 33.69, 32.70, 32.63[0m
+[0;32mI (20918) NTC: ADC: 1663 | V: 1.340 | R: 6837.99 | Temp: 33.81 C[0m
+[0;32mI (20918) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (20918) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (20918) TAG: Temp1: 33.81 C, Temp2: 32.70 C, Temp3: 32.61 C[0m
+[0;32mI (20928) mqtt: Published telemetry ntc: {"temperature1": 33.81, "temperature2": 32.70, "temperature3": 32.61}[0m
+[0;32mI (21418) mqtt: MQTT_EVENT_PUBLISHED, msg_id=50666[0m
+[0;32mI (25928) NTC: ADC: 1666 | V: 1.343 | R: 6858.79 | Temp: 33.73 C[0m
+[0;32mI (25928) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (25928) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (25928) TAG: Temp1: 33.73 C, Temp2: 32.63 C, Temp3: 32.61 C[0m
+[0;32mI (26038) DISPLAY: OLED updated with temperatures: 33.73, 32.63, 32.61[0m
+[0;32mI (30938) NTC: ADC: 1675 | V: 1.350 | R: 6921.49 | Temp: 33.52 C[0m
+[0;32mI (30938) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (30938) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (30938) TAG: Temp1: 33.52 C, Temp2: 32.68 C, Temp3: 32.63 C[0m
+[0;32mI (30948) mqtt: Published telemetry ntc: {"temperature1": 33.52, "temperature2": 32.68, "temperature3": 32.63}[0m
+[0;32mI (31248) mqtt: MQTT_EVENT_PUBLISHED, msg_id=65162[0m
+[0;32mI (35948) NTC: ADC: 1675 | V: 1.350 | R: 6921.49 | Temp: 33.52 C[0m
+[0;32mI (35948) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (35948) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (35948) TAG: Temp1: 33.52 C, Temp2: 32.75 C, Temp3: 32.68 C[0m
+[0;32mI (36058) DISPLAY: OLED updated with temperatures: 33.52, 32.75, 32.68[0m
+[0;32mI (40958) NTC: ADC: 1674 | V: 1.349 | R: 6914.50 | Temp: 33.54 C[0m
+[0;32mI (40958) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (40958) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (40958) TAG: Temp1: 33.54 C, Temp2: 32.70 C, Temp3: 32.63 C[0m
+[0;32mI (40968) mqtt: Published telemetry ntc: {"temperature1": 33.54, "temperature2": 32.70, "temperature3": 32.63}[0m
+[0;32mI (41308) mqtt: MQTT_EVENT_PUBLISHED, msg_id=40132[0m
+[0;32mI (45968) NTC: ADC: 1659 | V: 1.337 | R: 6810.35 | Temp: 33.90 C[0m
+[0;32mI (45968) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (45968) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (45968) TAG: Temp1: 33.90 C, Temp2: 32.70 C, Temp3: 32.70 C[0m
+[0;32mI (46078) DISPLAY: OLED updated with temperatures: 33.90, 32.70, 32.70[0m
+[0;32mI (50978) NTC: ADC: 1672 | V: 1.347 | R: 6900.54 | Temp: 33.59 C[0m
+[0;32mI (50978) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (50978) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (50978) TAG: Temp1: 33.59 C, Temp2: 32.70 C, Temp3: 32.66 C[0m
+[0;32mI (50988) mqtt: Published telemetry ntc: {"temperature1": 33.59, "temperature2": 32.70, "temperature3": 32.66}[0m
+[0;32mI (51528) mqtt: MQTT_EVENT_PUBLISHED, msg_id=13371[0m
+[0;32mI (55988) NTC: ADC: 1674 | V: 1.349 | R: 6914.50 | Temp: 33.54 C[0m
+[0;32mI (55988) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (55988) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (55988) TAG: Temp1: 33.54 C, Temp2: 32.68 C, Temp3: 32.63 C[0m
+[0;32mI (56098) DISPLAY: OLED updated with temperatures: 33.54, 32.68, 32.63[0m
+[0;32mI (60998) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (60998) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (60998) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (60998) TAG: Temp1: 33.40 C, Temp2: 32.66 C, Temp3: 32.63 C[0m
+[0;32mI (61008) mqtt: Published telemetry ntc: {"temperature1": 33.40, "temperature2": 32.66, "temperature3": 32.63}[0m
+[0;32mI (61358) mqtt: MQTT_EVENT_PUBLISHED, msg_id=22344[0m
+[0;32mI (66008) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (66008) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (66008) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (66008) TAG: Temp1: 33.40 C, Temp2: 32.63 C, Temp3: 32.78 C[0m
+[0;32mI (66118) DISPLAY: OLED updated with temperatures: 33.40, 32.63, 32.78[0m
+[0;32mI (71018) NTC: ADC: 1659 | V: 1.337 | R: 6810.35 | Temp: 33.90 C[0m
+[0;32mI (71018) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (71018) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (71018) TAG: Temp1: 33.90 C, Temp2: 32.63 C, Temp3: 32.75 C[0m
+[0;32mI (71028) mqtt: Published telemetry ntc: {"temperature1": 33.90, "temperature2": 32.63, "temperature3": 32.75}[0m
+[0;32mI (71398) mqtt: MQTT_EVENT_PUBLISHED, msg_id=5854[0m
+[0;32mI (76028) NTC: ADC: 1678 | V: 1.352 | R: 6942.49 | Temp: 33.44 C[0m
+[0;32mI (76028) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (76028) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (76028) TAG: Temp1: 33.44 C, Temp2: 32.63 C, Temp3: 32.75 C[0m
+[0;32mI (76138) DISPLAY: OLED updated with temperatures: 33.44, 32.63, 32.75[0m
+[0;32mI (81038) NTC: ADC: 1684 | V: 1.357 | R: 6984.65 | Temp: 33.30 C[0m
+[0;32mI (81038) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (81038) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (81038) TAG: Temp1: 33.30 C, Temp2: 32.66 C, Temp3: 32.75 C[0m
+[0;32mI (81048) mqtt: Published telemetry ntc: {"temperature1": 33.30, "temperature2": 32.66, "temperature3": 32.75}[0m
+[0;32mI (81428) mqtt: MQTT_EVENT_PUBLISHED, msg_id=57587[0m
+[0;32mI (86048) NTC: ADC: 1679 | V: 1.353 | R: 6949.50 | Temp: 33.42 C[0m
+[0;32mI (86048) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (86048) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (86048) TAG: Temp1: 33.42 C, Temp2: 32.61 C, Temp3: 32.78 C[0m
+[0;32mI (86158) DISPLAY: OLED updated with temperatures: 33.42, 32.61, 32.78[0m
+[0;32mI (91058) NTC: ADC: 1661 | V: 1.339 | R: 6824.16 | Temp: 33.85 C[0m
+[0;32mI (91058) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (91058) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (91058) TAG: Temp1: 33.85 C, Temp2: 32.63 C, Temp3: 32.87 C[0m
+[0;32mI (91068) mqtt: Published telemetry ntc: {"temperature1": 33.85, "temperature2": 32.63, "temperature3": 32.87}[0m
+[0;32mI (91468) mqtt: MQTT_EVENT_PUBLISHED, msg_id=60406[0m
+[0;32mI (96068) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (96068) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (96068) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (96068) TAG: Temp1: 33.40 C, Temp2: 32.59 C, Temp3: 32.80 C[0m
+[0;32mI (96178) DISPLAY: OLED updated with temperatures: 33.40, 32.59, 32.80[0m
+[0;32mI (101078) NTC: ADC: 1678 | V: 1.352 | R: 6942.49 | Temp: 33.44 C[0m
+[0;32mI (101078) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (101078) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (101078) TAG: Temp1: 33.44 C, Temp2: 32.63 C, Temp3: 32.78 C[0m
+[0;32mI (101088) mqtt: Published telemetry ntc: {"temperature1": 33.44, "temperature2": 32.63, "temperature3": 32.78}[0m
+[0;32mI (101498) mqtt: MQTT_EVENT_PUBLISHED, msg_id=22146[0m
+[0;32mI (106088) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (106088) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (106088) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (106088) TAG: Temp1: 33.40 C, Temp2: 32.63 C, Temp3: 32.87 C[0m
+[0;32mI (106198) DISPLAY: OLED updated with temperatures: 33.40, 32.63, 32.87[0m
+[0;32mI (111098) NTC: ADC: 1681 | V: 1.355 | R: 6963.55 | Temp: 33.37 C[0m
+[0;32mI (111098) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (111098) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (111098) TAG: Temp1: 33.37 C, Temp2: 32.63 C, Temp3: 32.78 C[0m
+[0;32mI (111108) mqtt: Published telemetry ntc: {"temperature1": 33.37, "temperature2": 32.63, "temperature3": 32.78}[0m
+[0;32mI (111538) mqtt: MQTT_EVENT_PUBLISHED, msg_id=43199[0m
+[0;32mI (116108) NTC: ADC: 1678 | V: 1.352 | R: 6942.49 | Temp: 33.44 C[0m
+[0;32mI (116108) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (116108) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (116108) TAG: Temp1: 33.44 C, Temp2: 32.63 C, Temp3: 32.87 C[0m
+[0;32mI (116218) DISPLAY: OLED updated with temperatures: 33.44, 32.63, 32.87[0m
+[0;32mI (121118) NTC: ADC: 1686 | V: 1.359 | R: 6998.75 | Temp: 33.25 C[0m
+[0;32mI (121118) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (121118) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (121118) TAG: Temp1: 33.25 C, Temp2: 32.61 C, Temp3: 32.75 C[0m
+[0;32mI (121128) mqtt: Published telemetry ntc: {"temperature1": 33.25, "temperature2": 32.61, "temperature3": 32.75}[0m
+[0;32mI (121578) mqtt: MQTT_EVENT_PUBLISHED, msg_id=25662[0m
+[0;32mI (126128) NTC: ADC: 1674 | V: 1.349 | R: 6914.50 | Temp: 33.54 C[0m
+[0;32mI (126128) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (126128) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (126128) TAG: Temp1: 33.54 C, Temp2: 32.66 C, Temp3: 32.85 C[0m
+[0;32mI (126238) DISPLAY: OLED updated with temperatures: 33.54, 32.66, 32.85[0m
+[0;32mI (131138) NTC: ADC: 1671 | V: 1.347 | R: 6893.56 | Temp: 33.61 C[0m
+[0;32mI (131138) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (131138) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (131138) TAG: Temp1: 33.61 C, Temp2: 32.63 C, Temp3: 32.85 C[0m
+[0;32mI (131148) mqtt: Published telemetry ntc: {"temperature1": 33.61, "temperature2": 32.63, "temperature3": 32.85}[0m
+[0;32mI (131618) mqtt: MQTT_EVENT_PUBLISHED, msg_id=4710[0m
+[0;32mI (136148) NTC: ADC: 1676 | V: 1.351 | R: 6928.48 | Temp: 33.49 C[0m
+[0;32mI (136148) NTC: ADC: 1715 | V: 1.382 | R: 7205.88 | Temp: 32.56 C[0m
+[0;32mI (136148) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (136148) TAG: Temp1: 33.49 C, Temp2: 32.56 C, Temp3: 32.75 C[0m
+[0;32mI (136258) DISPLAY: OLED updated with temperatures: 33.49, 32.56, 32.75[0m
+[0;32mI (141158) NTC: ADC: 1658 | V: 1.336 | R: 6803.45 | Temp: 33.93 C[0m
+[0;32mI (141158) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (141158) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (141158) TAG: Temp1: 33.93 C, Temp2: 32.61 C, Temp3: 32.87 C[0m
+[0;32mI (141168) mqtt: Published telemetry ntc: {"temperature1": 33.93, "temperature2": 32.61, "temperature3": 32.87}[0m
+[0;32mI (141638) mqtt: MQTT_EVENT_PUBLISHED, msg_id=43788[0m
+[0;32mI (146168) NTC: ADC: 1679 | V: 1.353 | R: 6949.50 | Temp: 33.42 C[0m
+[0;32mI (146168) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (146168) NTC: ADC: 1704 | V: 1.373 | R: 7126.73 | Temp: 32.82 C[0m
+[0;32mI (146168) TAG: Temp1: 33.42 C, Temp2: 32.59 C, Temp3: 32.82 C[0m
+[0;32mI (146278) DISPLAY: OLED updated with temperatures: 33.42, 32.59, 32.82[0m
+[0;32mI (151178) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (151178) NTC: ADC: 1715 | V: 1.382 | R: 7205.88 | Temp: 32.56 C[0m
+[0;32mI (151178) NTC: ADC: 1699 | V: 1.369 | R: 7090.99 | Temp: 32.94 C[0m
+[0;32mI (151178) TAG: Temp1: 33.40 C, Temp2: 32.56 C, Temp3: 32.94 C[0m
+[0;32mI (151188) mqtt: Published telemetry ntc: {"temperature1": 33.40, "temperature2": 32.56, "temperature3": 32.94}[0m
+[0;32mI (151678) mqtt: MQTT_EVENT_PUBLISHED, msg_id=28783[0m
+[0;32mI (156188) NTC: ADC: 1681 | V: 1.355 | R: 6963.55 | Temp: 33.37 C[0m
+[0;32mI (156188) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (156188) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (156188) TAG: Temp1: 33.37 C, Temp2: 32.63 C, Temp3: 32.78 C[0m
+[0;32mI (156298) DISPLAY: OLED updated with temperatures: 33.37, 32.63, 32.78[0m
+[0;32mI (161198) NTC: ADC: 1694 | V: 1.365 | R: 7055.39 | Temp: 33.06 C[0m
+[0;32mI (161198) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (161198) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (161198) TAG: Temp1: 33.06 C, Temp2: 32.63 C, Temp3: 32.87 C[0m
+[0;32mI (161208) mqtt: Published telemetry ntc: {"temperature1": 33.06, "temperature2": 32.63, "temperature3": 32.87}[0m
+[0;32mI (161728) mqtt: MQTT_EVENT_PUBLISHED, msg_id=46132[0m
+[0;32mI (166208) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (166208) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (166208) NTC: ADC: 1701 | V: 1.371 | R: 7105.26 | Temp: 32.89 C[0m
+[0;32mI (166208) TAG: Temp1: 33.40 C, Temp2: 32.59 C, Temp3: 32.89 C[0m
+[0;32mI (166318) DISPLAY: OLED updated with temperatures: 33.40, 32.59, 32.89[0m
+[0;32mI (171218) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (171218) NTC: ADC: 1718 | V: 1.384 | R: 7227.60 | Temp: 32.49 C[0m
+[0;32mI (171218) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (171218) TAG: Temp1: 33.40 C, Temp2: 32.49 C, Temp3: 32.85 C[0m
+[0;32mI (171228) mqtt: Published telemetry ntc: {"temperature1": 33.40, "temperature2": 32.49, "temperature3": 32.85}[0m
+[0;32mI (171548) mqtt: MQTT_EVENT_PUBLISHED, msg_id=6969[0m
+[0;32mI (176228) NTC: ADC: 1674 | V: 1.349 | R: 6914.50 | Temp: 33.54 C[0m
+[0;32mI (176228) NTC: ADC: 1713 | V: 1.380 | R: 7191.44 | Temp: 32.61 C[0m
+[0;32mI (176228) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (176228) TAG: Temp1: 33.54 C, Temp2: 32.61 C, Temp3: 32.87 C[0m
+[0;32mI (176338) DISPLAY: OLED updated with temperatures: 33.54, 32.61, 32.87[0m
+[0;32mI (181238) NTC: ADC: 1683 | V: 1.356 | R: 6977.61 | Temp: 33.32 C[0m
+[0;32mI (181238) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (181238) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (181238) TAG: Temp1: 33.32 C, Temp2: 32.59 C, Temp3: 32.75 C[0m
+[0;32mI (181248) mqtt: Published telemetry ntc: {"temperature1": 33.32, "temperature2": 32.59, "temperature3": 32.75}[0m
+[0;32mI (181788) mqtt: MQTT_EVENT_PUBLISHED, msg_id=60383[0m
+[0;32mI (186248) NTC: ADC: 1682 | V: 1.355 | R: 6970.58 | Temp: 33.35 C[0m
+[0;32mI (186248) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (186248) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (186248) TAG: Temp1: 33.35 C, Temp2: 32.59 C, Temp3: 32.75 C[0m
+[0;32mI (186358) DISPLAY: OLED updated with temperatures: 33.35, 32.59, 32.75[0m
+[0;32mI (191258) NTC: ADC: 1682 | V: 1.355 | R: 6970.58 | Temp: 33.35 C[0m
+[0;32mI (191258) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (191258) NTC: ADC: 1708 | V: 1.376 | R: 7155.43 | Temp: 32.73 C[0m
+[0;32mI (191258) TAG: Temp1: 33.35 C, Temp2: 32.59 C, Temp3: 32.73 C[0m
+[0;32mI (191268) mqtt: Published telemetry ntc: {"temperature1": 33.35, "temperature2": 32.59, "temperature3": 32.73}[0m
+[0;32mI (191838) mqtt: MQTT_EVENT_PUBLISHED, msg_id=12744[0m
+[0;32mI (196268) NTC: ADC: 1662 | V: 1.339 | R: 6831.07 | Temp: 33.83 C[0m
+[0;32mI (196268) NTC: ADC: 1717 | V: 1.384 | R: 7220.35 | Temp: 32.51 C[0m
+[0;32mI (196268) NTC: ADC: 1708 | V: 1.376 | R: 7155.43 | Temp: 32.73 C[0m
+[0;32mI (196268) TAG: Temp1: 33.83 C, Temp2: 32.51 C, Temp3: 32.73 C[0m
+[0;32mI (196378) DISPLAY: OLED updated with temperatures: 33.83, 32.51, 32.73[0m
+[0;32mI (201278) NTC: ADC: 1678 | V: 1.352 | R: 6942.49 | Temp: 33.44 C[0m
+[0;32mI (201278) NTC: ADC: 1717 | V: 1.384 | R: 7220.35 | Temp: 32.51 C[0m
+[0;32mI (201278) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (201278) TAG: Temp1: 33.44 C, Temp2: 32.51 C, Temp3: 32.78 C[0m
+[0;32mI (201288) mqtt: Published telemetry ntc: {"temperature1": 33.44, "temperature2": 32.51, "temperature3": 32.78}[0m
+[0;32mI (201658) mqtt: MQTT_EVENT_PUBLISHED, msg_id=34936[0m
+[0;32mI (206288) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (206288) NTC: ADC: 1715 | V: 1.382 | R: 7205.88 | Temp: 32.56 C[0m
+[0;32mI (206288) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (206288) TAG: Temp1: 33.40 C, Temp2: 32.56 C, Temp3: 32.85 C[0m
+[0;32mI (206398) DISPLAY: OLED updated with temperatures: 33.40, 32.56, 32.85[0m
+[0;32mI (211298) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (211298) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (211298) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (211298) TAG: Temp1: 33.40 C, Temp2: 32.47 C, Temp3: 32.87 C[0m
+[0;32mI (211308) mqtt: Published telemetry ntc: {"temperature1": 33.40, "temperature2": 32.47, "temperature3": 32.87}[0m
+[0;32mI (211688) mqtt: MQTT_EVENT_PUBLISHED, msg_id=19548[0m
+[0;32mI (216308) NTC: ADC: 1698 | V: 1.368 | R: 7083.86 | Temp: 32.97 C[0m
+[0;32mI (216308) NTC: ADC: 1715 | V: 1.382 | R: 7205.88 | Temp: 32.56 C[0m
+[0;32mI (216308) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (216308) TAG: Temp1: 32.97 C, Temp2: 32.56 C, Temp3: 32.80 C[0m
+[0;32mI (216418) DISPLAY: OLED updated with temperatures: 32.97, 32.56, 32.80[0m
+[0;32mI (221318) NTC: ADC: 1676 | V: 1.351 | R: 6928.48 | Temp: 33.49 C[0m
+[0;32mI (221318) NTC: ADC: 1718 | V: 1.384 | R: 7227.60 | Temp: 32.49 C[0m
+[0;32mI (221318) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (221318) TAG: Temp1: 33.49 C, Temp2: 32.49 C, Temp3: 32.80 C[0m
+[0;32mI (221328) mqtt: Published telemetry ntc: {"temperature1": 33.49, "temperature2": 32.49, "temperature3": 32.80}[0m
+[0;32mI (221928) mqtt: MQTT_EVENT_PUBLISHED, msg_id=9314[0m
+[0;32mI (226328) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (226328) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (226328) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (226328) TAG: Temp1: 33.40 C, Temp2: 32.47 C, Temp3: 32.85 C[0m
+[0;32mI (226438) DISPLAY: OLED updated with temperatures: 33.40, 32.47, 32.85[0m
+[0;32mI (231338) NTC: ADC: 1689 | V: 1.361 | R: 7019.95 | Temp: 33.18 C[0m
+[0;32mI (231338) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (231338) NTC: ADC: 1696 | V: 1.367 | R: 7069.61 | Temp: 33.01 C[0m
+[0;32mI (231338) TAG: Temp1: 33.18 C, Temp2: 32.80 C, Temp3: 33.01 C[0m
+[0;32mI (231348) mqtt: Published telemetry ntc: {"temperature1": 33.18, "temperature2": 32.80, "temperature3": 33.01}[0m
+[0;32mI (231758) mqtt: MQTT_EVENT_PUBLISHED, msg_id=51260[0m
+[0;32mI (236348) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (236348) NTC: ADC: 1723 | V: 1.388 | R: 7263.91 | Temp: 32.37 C[0m
+[0;32mI (236348) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (236348) TAG: Temp1: 33.40 C, Temp2: 32.37 C, Temp3: 32.85 C[0m
+[0;32mI (236458) DISPLAY: OLED updated with temperatures: 33.40, 32.37, 32.85[0m
+[0;32mI (241358) NTC: ADC: 1670 | V: 1.346 | R: 6886.60 | Temp: 33.64 C[0m
+[0;32mI (241358) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (241358) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (241358) TAG: Temp1: 33.64 C, Temp2: 32.47 C, Temp3: 32.87 C[0m
+[0;32mI (241368) mqtt: Published telemetry ntc: {"temperature1": 33.64, "temperature2": 32.47, "temperature3": 32.87}[0m
+[0;32mI (241808) mqtt: MQTT_EVENT_PUBLISHED, msg_id=58449[0m
+[0;32mI (246368) NTC: ADC: 1686 | V: 1.359 | R: 6998.75 | Temp: 33.25 C[0m
+[0;32mI (246368) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (246368) NTC: ADC: 1701 | V: 1.371 | R: 7105.26 | Temp: 32.89 C[0m
+[0;32mI (246368) TAG: Temp1: 33.25 C, Temp2: 32.47 C, Temp3: 32.89 C[0m
+[0;32mI (246478) DISPLAY: OLED updated with temperatures: 33.25, 32.47, 32.89[0m
+[0;32mI (251378) NTC: ADC: 1689 | V: 1.361 | R: 7019.95 | Temp: 33.18 C[0m
+[0;32mI (251378) NTC: ADC: 1721 | V: 1.387 | R: 7249.37 | Temp: 32.42 C[0m
+[0;32mI (251378) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (251378) TAG: Temp1: 33.18 C, Temp2: 32.42 C, Temp3: 32.70 C[0m
+[0;32mI (251388) mqtt: Published telemetry ntc: {"temperature1": 33.18, "temperature2": 32.42, "temperature3": 32.70}[0m
+[0;32mI (251848) mqtt: MQTT_EVENT_PUBLISHED, msg_id=5565[0m
+[0;32mI (256388) NTC: ADC: 1674 | V: 1.349 | R: 6914.50 | Temp: 33.54 C[0m
+[0;32mI (256388) NTC: ADC: 1722 | V: 1.388 | R: 7256.64 | Temp: 32.40 C[0m
+[0;32mI (256388) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (256388) TAG: Temp1: 33.54 C, Temp2: 32.40 C, Temp3: 32.70 C[0m
+[0;32mI (256498) DISPLAY: OLED updated with temperatures: 33.54, 32.40, 32.70[0m
+[0;32mI (261398) NTC: ADC: 1686 | V: 1.359 | R: 6998.75 | Temp: 33.25 C[0m
+[0;32mI (261398) NTC: ADC: 1721 | V: 1.387 | R: 7249.37 | Temp: 32.42 C[0m
+[0;32mI (261398) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (261398) TAG: Temp1: 33.25 C, Temp2: 32.42 C, Temp3: 32.70 C[0m
+[0;32mI (261408) mqtt: Published telemetry ntc: {"temperature1": 33.25, "temperature2": 32.42, "temperature3": 32.70}[0m
+[0;32mI (263208) mqtt: MQTT_EVENT_PUBLISHED, msg_id=27469[0m
+[0;32mI (266408) NTC: ADC: 1681 | V: 1.355 | R: 6963.55 | Temp: 33.37 C[0m
+[0;32mI (266408) NTC: ADC: 1725 | V: 1.390 | R: 7278.48 | Temp: 32.32 C[0m
+[0;32mI (266408) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (266408) TAG: Temp1: 33.37 C, Temp2: 32.32 C, Temp3: 32.68 C[0m
+[0;32mI (266518) DISPLAY: OLED updated with temperatures: 33.37, 32.32, 32.68[0m
+[0;32mI (271418) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (271418) NTC: ADC: 1723 | V: 1.388 | R: 7263.91 | Temp: 32.37 C[0m
+[0;32mI (271418) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (271418) TAG: Temp1: 33.04 C, Temp2: 32.37 C, Temp3: 32.68 C[0m
+[0;32mI (271428) mqtt: Published telemetry ntc: {"temperature1": 33.04, "temperature2": 32.37, "temperature3": 32.68}[0m
+[0;32mI (271898) mqtt: MQTT_EVENT_PUBLISHED, msg_id=18767[0m
+[0;32mI (276428) NTC: ADC: 1682 | V: 1.355 | R: 6970.58 | Temp: 33.35 C[0m
+[0;32mI (276428) NTC: ADC: 1725 | V: 1.390 | R: 7278.48 | Temp: 32.32 C[0m
+[0;32mI (276428) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (276428) TAG: Temp1: 33.35 C, Temp2: 32.32 C, Temp3: 32.68 C[0m
+[0;32mI (276538) DISPLAY: OLED updated with temperatures: 33.35, 32.32, 32.68[0m
+[0;32mI (281438) NTC: ADC: 1667 | V: 1.343 | R: 6865.73 | Temp: 33.71 C[0m
+[0;32mI (281438) NTC: ADC: 1727 | V: 1.392 | R: 7293.07 | Temp: 32.28 C[0m
+[0;32mI (281438) NTC: ADC: 1709 | V: 1.377 | R: 7162.62 | Temp: 32.70 C[0m
+[0;32mI (281438) TAG: Temp1: 33.71 C, Temp2: 32.28 C, Temp3: 32.70 C[0m
+[0;32mI (281448) mqtt: Published telemetry ntc: {"temperature1": 33.71, "temperature2": 32.28, "temperature3": 32.70}[0m
+[0;32mI (281988) mqtt: MQTT_EVENT_PUBLISHED, msg_id=64312[0m
+[0;32mI (286448) NTC: ADC: 1697 | V: 1.368 | R: 7076.73 | Temp: 32.99 C[0m
+[0;32mI (286448) NTC: ADC: 1728 | V: 1.393 | R: 7300.38 | Temp: 32.25 C[0m
+[0;32mI (286448) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (286448) TAG: Temp1: 32.99 C, Temp2: 32.25 C, Temp3: 32.63 C[0m
+[0;32mI (286558) DISPLAY: OLED updated with temperatures: 32.99, 32.25, 32.63[0m
+[0;32mI (291458) NTC: ADC: 1686 | V: 1.359 | R: 6998.75 | Temp: 33.25 C[0m
+[0;32mI (291458) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (291458) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (291458) TAG: Temp1: 33.25 C, Temp2: 32.30 C, Temp3: 32.68 C[0m
+[0;32mI (291468) mqtt: Published telemetry ntc: {"temperature1": 33.25, "temperature2": 32.30, "temperature3": 32.68}[0m
+[0;32mI (291978) mqtt: MQTT_EVENT_PUBLISHED, msg_id=34834[0m
+[0;32mI (296468) NTC: ADC: 1680 | V: 1.354 | R: 6956.52 | Temp: 33.40 C[0m
+[0;32mI (296468) NTC: ADC: 1716 | V: 1.383 | R: 7213.11 | Temp: 32.54 C[0m
+[0;32mI (296468) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (296468) TAG: Temp1: 33.40 C, Temp2: 32.54 C, Temp3: 32.80 C[0m
+[0;32mI (296578) DISPLAY: OLED updated with temperatures: 33.40, 32.54, 32.80[0m
+[0;32mI (301478) NTC: ADC: 1665 | V: 1.342 | R: 6851.85 | Temp: 33.76 C[0m
+[0;32mI (301478) NTC: ADC: 1727 | V: 1.392 | R: 7293.07 | Temp: 32.28 C[0m
+[0;32mI (301478) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (301478) TAG: Temp1: 33.76 C, Temp2: 32.28 C, Temp3: 32.66 C[0m
+[0;32mI (301488) mqtt: Published telemetry ntc: {"temperature1": 33.76, "temperature2": 32.28, "temperature3": 32.66}[0m
+[0;32mI (302008) mqtt: MQTT_EVENT_PUBLISHED, msg_id=53627[0m
+[0;32mI (306488) NTC: ADC: 1683 | V: 1.356 | R: 6977.61 | Temp: 33.32 C[0m
+[0;32mI (306488) NTC: ADC: 1723 | V: 1.388 | R: 7263.91 | Temp: 32.37 C[0m
+[0;32mI (306488) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (306488) TAG: Temp1: 33.32 C, Temp2: 32.37 C, Temp3: 32.63 C[0m
+[0;32mI (306598) DISPLAY: OLED updated with temperatures: 33.32, 32.37, 32.63[0m
+[0;32mI (311498) NTC: ADC: 1694 | V: 1.365 | R: 7055.39 | Temp: 33.06 C[0m
+[0;32mI (311498) NTC: ADC: 1724 | V: 1.389 | R: 7271.19 | Temp: 32.35 C[0m
+[0;32mI (311498) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (311498) TAG: Temp1: 33.06 C, Temp2: 32.35 C, Temp3: 32.63 C[0m
+[0;32mI (311508) mqtt: Published telemetry ntc: {"temperature1": 33.06, "temperature2": 32.35, "temperature3": 32.63}[0m
+[0;32mI (311848) mqtt: MQTT_EVENT_PUBLISHED, msg_id=63924[0m
+[0;32mI (316508) NTC: ADC: 1683 | V: 1.356 | R: 6977.61 | Temp: 33.32 C[0m
+[0;32mI (316508) NTC: ADC: 1724 | V: 1.389 | R: 7271.19 | Temp: 32.35 C[0m
+[0;32mI (316508) NTC: ADC: 1715 | V: 1.382 | R: 7205.88 | Temp: 32.56 C[0m
+[0;32mI (316508) TAG: Temp1: 33.32 C, Temp2: 32.35 C, Temp3: 32.56 C[0m
+[0;32mI (316618) DISPLAY: OLED updated with temperatures: 33.32, 32.35, 32.56[0m
+[0;32mI (321518) NTC: ADC: 1694 | V: 1.365 | R: 7055.39 | Temp: 33.06 C[0m
+[0;32mI (321518) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (321518) NTC: ADC: 1717 | V: 1.384 | R: 7220.35 | Temp: 32.51 C[0m
+[0;32mI (321518) TAG: Temp1: 33.06 C, Temp2: 32.30 C, Temp3: 32.51 C[0m
+[0;32mI (321528) mqtt: Published telemetry ntc: {"temperature1": 33.06, "temperature2": 32.30, "temperature3": 32.51}[0m
+[0;32mI (321878) mqtt: MQTT_EVENT_PUBLISHED, msg_id=9405[0m
+[0;32mI (326528) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (326528) NTC: ADC: 1725 | V: 1.390 | R: 7278.48 | Temp: 32.32 C[0m
+[0;32mI (326528) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (326528) TAG: Temp1: 33.04 C, Temp2: 32.32 C, Temp3: 32.47 C[0m
+[0;32mI (326638) DISPLAY: OLED updated with temperatures: 33.04, 32.32, 32.47[0m
+[0;32mI (331538) NTC: ADC: 1690 | V: 1.362 | R: 7027.03 | Temp: 33.16 C[0m
+[0;32mI (331538) NTC: ADC: 1724 | V: 1.389 | R: 7271.19 | Temp: 32.35 C[0m
+[0;32mI (331538) NTC: ADC: 1716 | V: 1.383 | R: 7213.11 | Temp: 32.54 C[0m
+[0;32mI (331538) TAG: Temp1: 33.16 C, Temp2: 32.35 C, Temp3: 32.54 C[0m
+[0;32mI (331548) mqtt: Published telemetry ntc: {"temperature1": 33.16, "temperature2": 32.35, "temperature3": 32.54}[0m
+[0;32mI (332118) mqtt: MQTT_EVENT_PUBLISHED, msg_id=33396[0m
+[0;32mI (336548) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (336548) NTC: ADC: 1725 | V: 1.390 | R: 7278.48 | Temp: 32.32 C[0m
+[0;32mI (336548) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (336548) TAG: Temp1: 32.75 C, Temp2: 32.32 C, Temp3: 32.47 C[0m
+[0;32mI (336658) DISPLAY: OLED updated with temperatures: 32.75, 32.32, 32.47[0m
+[0;32mI (341558) NTC: ADC: 1696 | V: 1.367 | R: 7069.61 | Temp: 33.01 C[0m
+[0;32mI (341558) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (341558) NTC: ADC: 1725 | V: 1.390 | R: 7278.48 | Temp: 32.32 C[0m
+[0;32mI (341558) TAG: Temp1: 33.01 C, Temp2: 32.30 C, Temp3: 32.32 C[0m
+[0;32mI (341568) mqtt: Published telemetry ntc: {"temperature1": 33.01, "temperature2": 32.30, "temperature3": 32.32}[0m
+[0;32mI (341948) mqtt: MQTT_EVENT_PUBLISHED, msg_id=45361[0m
+[0;32mI (346568) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (346568) NTC: ADC: 1727 | V: 1.392 | R: 7293.07 | Temp: 32.28 C[0m
+[0;32mI (346568) NTC: ADC: 1721 | V: 1.387 | R: 7249.37 | Temp: 32.42 C[0m
+[0;32mI (346568) TAG: Temp1: 32.63 C, Temp2: 32.28 C, Temp3: 32.42 C[0m
+[0;32mI (346678) DISPLAY: OLED updated with temperatures: 32.63, 32.28, 32.42[0m
+[0;32mI (351578) NTC: ADC: 1691 | V: 1.363 | R: 7034.11 | Temp: 33.13 C[0m
+[0;32mI (351578) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (351578) NTC: ADC: 1721 | V: 1.387 | R: 7249.37 | Temp: 32.42 C[0m
+[0;32mI (351578) TAG: Temp1: 33.13 C, Temp2: 32.30 C, Temp3: 32.42 C[0m
+[0;32mI (351588) mqtt: Published telemetry ntc: {"temperature1": 33.13, "temperature2": 32.30, "temperature3": 32.42}[0m
+[0;32mI (351988) mqtt: MQTT_EVENT_PUBLISHED, msg_id=62610[0m
+[0;32mI (356588) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (356588) NTC: ADC: 1728 | V: 1.393 | R: 7300.38 | Temp: 32.25 C[0m
+[0;32mI (356588) NTC: ADC: 1723 | V: 1.388 | R: 7263.91 | Temp: 32.37 C[0m
+[0;32mI (356588) TAG: Temp1: 32.85 C, Temp2: 32.25 C, Temp3: 32.37 C[0m
+[0;32mI (356698) DISPLAY: OLED updated with temperatures: 32.85, 32.25, 32.37[0m
+[0;32mI (361598) NTC: ADC: 1693 | V: 1.364 | R: 7048.29 | Temp: 33.09 C[0m
+[0;32mI (361598) NTC: ADC: 1717 | V: 1.384 | R: 7220.35 | Temp: 32.51 C[0m
+[0;32mI (361598) NTC: ADC: 1719 | V: 1.385 | R: 7234.85 | Temp: 32.47 C[0m
+[0;32mI (361598) TAG: Temp1: 33.09 C, Temp2: 32.51 C, Temp3: 32.47 C[0m
+[0;32mI (361608) mqtt: Published telemetry ntc: {"temperature1": 33.09, "temperature2": 32.51, "temperature3": 32.47}[0m
+[0;32mI (362018) mqtt: MQTT_EVENT_PUBLISHED, msg_id=63416[0m
+[0;32mI (366608) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (366608) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (366608) NTC: ADC: 1726 | V: 1.391 | R: 7285.77 | Temp: 32.30 C[0m
+[0;32mI (366608) TAG: Temp1: 32.85 C, Temp2: 32.30 C, Temp3: 32.30 C[0m
+[0;32mI (366718) DISPLAY: OLED updated with temperatures: 32.85, 32.30, 32.30[0m
+[0;32mI (371618) NTC: ADC: 1701 | V: 1.371 | R: 7105.26 | Temp: 32.89 C[0m
+[0;32mI (371618) NTC: ADC: 1728 | V: 1.393 | R: 7300.38 | Temp: 32.25 C[0m
+[0;32mI (371618) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (371618) TAG: Temp1: 32.89 C, Temp2: 32.25 C, Temp3: 32.21 C[0m
+[0;32mI (371628) mqtt: Published telemetry ntc: {"temperature1": 32.89, "temperature2": 32.25, "temperature3": 32.21}[0m
+[0;32mI (372048) mqtt: MQTT_EVENT_PUBLISHED, msg_id=58639[0m
+[0;32mI (376628) NTC: ADC: 1698 | V: 1.368 | R: 7083.86 | Temp: 32.97 C[0m
+[0;32mI (376628) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (376628) NTC: ADC: 1728 | V: 1.393 | R: 7300.38 | Temp: 32.25 C[0m
+[0;32mI (376628) TAG: Temp1: 32.97 C, Temp2: 32.21 C, Temp3: 32.25 C[0m
+[0;32mI (376738) DISPLAY: OLED updated with temperatures: 32.97, 32.21, 32.25[0m
+[0;32mI (381638) NTC: ADC: 1698 | V: 1.368 | R: 7083.86 | Temp: 32.97 C[0m
+[0;32mI (381638) NTC: ADC: 1731 | V: 1.395 | R: 7322.33 | Temp: 32.18 C[0m
+[0;32mI (381638) NTC: ADC: 1733 | V: 1.397 | R: 7337.00 | Temp: 32.14 C[0m
+[0;32mI (381638) TAG: Temp1: 32.97 C, Temp2: 32.18 C, Temp3: 32.14 C[0m
+[0;32mI (381648) mqtt: Published telemetry ntc: {"temperature1": 32.97, "temperature2": 32.18, "temperature3": 32.14}[0m
+[0;32mI (382108) mqtt: MQTT_EVENT_PUBLISHED, msg_id=62427[0m
+[0;32mI (386648) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (386648) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (386648) NTC: ADC: 1729 | V: 1.393 | R: 7307.69 | Temp: 32.23 C[0m
+[0;32mI (386648) TAG: Temp1: 32.85 C, Temp2: 32.21 C, Temp3: 32.23 C[0m
+[0;32mI (386758) DISPLAY: OLED updated with temperatures: 32.85, 32.21, 32.23[0m
+[0;32mI (391658) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (391658) NTC: ADC: 1728 | V: 1.393 | R: 7300.38 | Temp: 32.25 C[0m
+[0;32mI (391658) NTC: ADC: 1729 | V: 1.393 | R: 7307.69 | Temp: 32.23 C[0m
+[0;32mI (391658) TAG: Temp1: 32.63 C, Temp2: 32.25 C, Temp3: 32.23 C[0m
+[0;32mI (391668) mqtt: Published telemetry ntc: {"temperature1": 32.63, "temperature2": 32.25, "temperature3": 32.23}[0m
+[0;32mI (392128) mqtt: MQTT_EVENT_PUBLISHED, msg_id=32368[0m
+[0;32mI (396668) NTC: ADC: 1714 | V: 1.381 | R: 7198.66 | Temp: 32.59 C[0m
+[0;32mI (396668) NTC: ADC: 1729 | V: 1.393 | R: 7307.69 | Temp: 32.23 C[0m
+[0;32mI (396668) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (396668) TAG: Temp1: 32.59 C, Temp2: 32.23 C, Temp3: 32.21 C[0m
+[0;32mI (396778) DISPLAY: OLED updated with temperatures: 32.59, 32.23, 32.21[0m
+[0;32mI (401678) NTC: ADC: 1690 | V: 1.362 | R: 7027.03 | Temp: 33.16 C[0m
+[0;32mI (401678) NTC: ADC: 1727 | V: 1.392 | R: 7293.07 | Temp: 32.28 C[0m
+[0;32mI (401678) NTC: ADC: 1731 | V: 1.395 | R: 7322.33 | Temp: 32.18 C[0m
+[0;32mI (401678) TAG: Temp1: 33.16 C, Temp2: 32.28 C, Temp3: 32.18 C[0m
+[0;32mI (401688) mqtt: Published telemetry ntc: {"temperature1": 33.16, "temperature2": 32.28, "temperature3": 32.18}[0m
+[0;32mI (402158) mqtt: MQTT_EVENT_PUBLISHED, msg_id=7041[0m
+[0;32mI (406688) NTC: ADC: 1690 | V: 1.362 | R: 7027.03 | Temp: 33.16 C[0m
+[0;32mI (406688) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (406688) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (406688) TAG: Temp1: 33.16 C, Temp2: 32.21 C, Temp3: 32.11 C[0m
+[0;32mI (406798) DISPLAY: OLED updated with temperatures: 33.16, 32.21, 32.11[0m
+[0;32mI (411698) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (411698) NTC: ADC: 1729 | V: 1.393 | R: 7307.69 | Temp: 32.23 C[0m
+[0;32mI (411698) NTC: ADC: 1738 | V: 1.401 | R: 7373.78 | Temp: 32.02 C[0m
+[0;32mI (411698) TAG: Temp1: 32.78 C, Temp2: 32.23 C, Temp3: 32.02 C[0m
+[0;32mI (411708) mqtt: Published telemetry ntc: {"temperature1": 32.78, "temperature2": 32.23, "temperature3": 32.02}[0m
+[0;32mI (411988) mqtt: MQTT_EVENT_PUBLISHED, msg_id=51777[0m
+[0;32mI (416708) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (416708) NTC: ADC: 1731 | V: 1.395 | R: 7322.33 | Temp: 32.18 C[0m
+[0;32mI (416708) NTC: ADC: 1733 | V: 1.397 | R: 7337.00 | Temp: 32.14 C[0m
+[0;32mI (416708) TAG: Temp1: 32.75 C, Temp2: 32.18 C, Temp3: 32.14 C[0m
+[0;32mI (416818) DISPLAY: OLED updated with temperatures: 32.75, 32.18, 32.14[0m
+[0;32mI (421718) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (421718) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (421718) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (421718) TAG: Temp1: 32.68 C, Temp2: 32.21 C, Temp3: 32.11 C[0m
+[0;32mI (421728) mqtt: Published telemetry ntc: {"temperature1": 32.68, "temperature2": 32.21, "temperature3": 32.11}[0m
+[0;32mI (422228) mqtt: MQTT_EVENT_PUBLISHED, msg_id=54427[0m
+[0;32mI (426728) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (426728) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (426728) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (426728) TAG: Temp1: 33.04 C, Temp2: 31.90 C, Temp3: 32.11 C[0m
+[0;32mI (426838) DISPLAY: OLED updated with temperatures: 33.04, 31.90, 32.11[0m
+[0;32mI (431738) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (431738) NTC: ADC: 1733 | V: 1.397 | R: 7337.00 | Temp: 32.14 C[0m
+[0;32mI (431738) NTC: ADC: 1739 | V: 1.401 | R: 7381.15 | Temp: 31.99 C[0m
+[0;32mI (431738) TAG: Temp1: 32.78 C, Temp2: 32.14 C, Temp3: 31.99 C[0m
+[0;32mI (431748) mqtt: Published telemetry ntc: {"temperature1": 32.78, "temperature2": 32.14, "temperature3": 31.99}[0m
+[0;32mI (432268) mqtt: MQTT_EVENT_PUBLISHED, msg_id=1627[0m
+[0;32mI (436748) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (436748) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (436748) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (436748) TAG: Temp1: 32.68 C, Temp2: 32.11 C, Temp3: 31.95 C[0m
+[0;32mI (436858) DISPLAY: OLED updated with temperatures: 32.68, 32.11, 31.95[0m
+[0;32mI (441758) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (441758) NTC: ADC: 1735 | V: 1.398 | R: 7351.69 | Temp: 32.09 C[0m
+[0;32mI (441758) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (441758) TAG: Temp1: 32.63 C, Temp2: 32.09 C, Temp3: 31.92 C[0m
+[0;32mI (441768) mqtt: Published telemetry ntc: {"temperature1": 32.63, "temperature2": 32.09, "temperature3": 31.92}[0m
+[0;32mI (442098) mqtt: MQTT_EVENT_PUBLISHED, msg_id=4344[0m
+[0;32mI (446768) NTC: ADC: 1693 | V: 1.364 | R: 7048.29 | Temp: 33.09 C[0m
+[0;32mI (446768) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (446768) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (446768) TAG: Temp1: 33.09 C, Temp2: 32.11 C, Temp3: 31.92 C[0m
+[0;32mI (446878) DISPLAY: OLED updated with temperatures: 33.09, 32.11, 31.92[0m
+[0;32mI (451778) NTC: ADC: 1696 | V: 1.367 | R: 7069.61 | Temp: 33.01 C[0m
+[0;32mI (451778) NTC: ADC: 1735 | V: 1.398 | R: 7351.69 | Temp: 32.09 C[0m
+[0;32mI (451778) NTC: ADC: 1740 | V: 1.402 | R: 7388.54 | Temp: 31.97 C[0m
+[0;32mI (451778) TAG: Temp1: 33.01 C, Temp2: 32.09 C, Temp3: 31.97 C[0m
+[0;32mI (451788) mqtt: Published telemetry ntc: {"temperature1": 33.01, "temperature2": 32.09, "temperature3": 31.97}[0m
+[0;32mI (452338) mqtt: MQTT_EVENT_PUBLISHED, msg_id=56419[0m
+[0;32mI (456788) NTC: ADC: 1705 | V: 1.374 | R: 7133.89 | Temp: 32.80 C[0m
+[0;32mI (456788) NTC: ADC: 1738 | V: 1.401 | R: 7373.78 | Temp: 32.02 C[0m
+[0;32mI (456788) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (456788) TAG: Temp1: 32.80 C, Temp2: 32.02 C, Temp3: 31.92 C[0m
+[0;32mI (456898) DISPLAY: OLED updated with temperatures: 32.80, 32.02, 31.92[0m
+[0;32mI (461798) NTC: ADC: 1683 | V: 1.356 | R: 6977.61 | Temp: 33.32 C[0m
+[0;32mI (461798) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (461798) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (461798) TAG: Temp1: 33.32 C, Temp2: 32.04 C, Temp3: 31.88 C[0m
+[0;32mI (461808) mqtt: Published telemetry ntc: {"temperature1": 33.32, "temperature2": 32.04, "temperature3": 31.88}[0m
+[0;32mI (462378) mqtt: MQTT_EVENT_PUBLISHED, msg_id=38690[0m
+[0;32mI (466808) NTC: ADC: 1697 | V: 1.368 | R: 7076.73 | Temp: 32.99 C[0m
+[0;32mI (466808) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (466808) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (466808) TAG: Temp1: 32.99 C, Temp2: 32.04 C, Temp3: 31.92 C[0m
+[0;32mI (466918) DISPLAY: OLED updated with temperatures: 32.99, 32.04, 31.92[0m
+[0;32mI (471818) NTC: ADC: 1702 | V: 1.372 | R: 7112.41 | Temp: 32.87 C[0m
+[0;32mI (471818) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (471818) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (471818) TAG: Temp1: 32.87 C, Temp2: 32.04 C, Temp3: 31.92 C[0m
+[0;32mI (471828) mqtt: Published telemetry ntc: {"temperature1": 32.87, "temperature2": 32.04, "temperature3": 31.92}[0m
+[0;32mI (472208) mqtt: MQTT_EVENT_PUBLISHED, msg_id=15934[0m
+[0;32mI (476828) NTC: ADC: 1712 | V: 1.380 | R: 7184.22 | Temp: 32.63 C[0m
+[0;32mI (476828) NTC: ADC: 1735 | V: 1.398 | R: 7351.69 | Temp: 32.09 C[0m
+[0;32mI (476828) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (476828) TAG: Temp1: 32.63 C, Temp2: 32.09 C, Temp3: 31.92 C[0m
+[0;32mI (476938) DISPLAY: OLED updated with temperatures: 32.63, 32.09, 31.92[0m
+[0;32mI (481838) NTC: ADC: 1696 | V: 1.367 | R: 7069.61 | Temp: 33.01 C[0m
+[0;32mI (481838) NTC: ADC: 1738 | V: 1.401 | R: 7373.78 | Temp: 32.02 C[0m
+[0;32mI (481838) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (481838) TAG: Temp1: 33.01 C, Temp2: 32.02 C, Temp3: 31.90 C[0m
+[0;32mI (481848) mqtt: Published telemetry ntc: {"temperature1": 33.01, "temperature2": 32.02, "temperature3": 31.90}[0m
+[0;32mI (482378) mqtt: MQTT_EVENT_PUBLISHED, msg_id=16669[0m
+[0;32mI (486848) NTC: ADC: 1707 | V: 1.376 | R: 7148.24 | Temp: 32.75 C[0m
+[0;32mI (486848) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (486848) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (486848) TAG: Temp1: 32.75 C, Temp2: 32.11 C, Temp3: 31.95 C[0m
+[0;32mI (486958) DISPLAY: OLED updated with temperatures: 32.75, 32.11, 31.95[0m
+[0;32mI (491858) NTC: ADC: 1696 | V: 1.367 | R: 7069.61 | Temp: 33.01 C[0m
+[0;32mI (491858) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (491858) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (491858) TAG: Temp1: 33.01 C, Temp2: 32.11 C, Temp3: 31.88 C[0m
+[0;32mI (491868) mqtt: Published telemetry ntc: {"temperature1": 33.01, "temperature2": 32.11, "temperature3": 31.88}[0m
+[0;32mI (492478) mqtt: MQTT_EVENT_PUBLISHED, msg_id=37787[0m
+[0;32mI (496868) NTC: ADC: 1698 | V: 1.368 | R: 7083.86 | Temp: 32.97 C[0m
+[0;32mI (496868) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (496868) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (496868) TAG: Temp1: 32.97 C, Temp2: 32.21 C, Temp3: 31.95 C[0m
+[0;32mI (496978) DISPLAY: OLED updated with temperatures: 32.97, 32.21, 31.95[0m
+[0;32mI (501878) NTC: ADC: 1703 | V: 1.372 | R: 7119.57 | Temp: 32.85 C[0m
+[0;32mI (501878) NTC: ADC: 1732 | V: 1.396 | R: 7329.67 | Temp: 32.16 C[0m
+[0;32mI (501878) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (501878) TAG: Temp1: 32.85 C, Temp2: 32.16 C, Temp3: 31.88 C[0m
+[0;32mI (501888) mqtt: Published telemetry ntc: {"temperature1": 32.85, "temperature2": 32.16, "temperature3": 31.88}[0m
+[0;32mI (502308) mqtt: MQTT_EVENT_PUBLISHED, msg_id=30660[0m
+[0;32mI (506888) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (506888) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (506888) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (506888) TAG: Temp1: 33.04 C, Temp2: 32.11 C, Temp3: 31.95 C[0m
+[0;32mI (506998) DISPLAY: OLED updated with temperatures: 33.04, 32.11, 31.95[0m
+[0;32mI (511898) NTC: ADC: 1710 | V: 1.378 | R: 7169.81 | Temp: 32.68 C[0m
+[0;32mI (511898) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (511898) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (511898) TAG: Temp1: 32.68 C, Temp2: 32.04 C, Temp3: 31.88 C[0m
+[0;32mI (511908) mqtt: Published telemetry ntc: {"temperature1": 32.68, "temperature2": 32.04, "temperature3": 31.88}[0m
+[0;32mI (512348) mqtt: MQTT_EVENT_PUBLISHED, msg_id=22608[0m
+[0;32mI (516908) NTC: ADC: 1690 | V: 1.362 | R: 7027.03 | Temp: 33.16 C[0m
+[0;32mI (516908) NTC: ADC: 1735 | V: 1.398 | R: 7351.69 | Temp: 32.09 C[0m
+[0;32mI (516908) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (516908) TAG: Temp1: 33.16 C, Temp2: 32.09 C, Temp3: 31.88 C[0m
+[0;32mI (517018) DISPLAY: OLED updated with temperatures: 33.16, 32.09, 31.88[0m
+[0;32mI (521918) NTC: ADC: 1698 | V: 1.368 | R: 7083.86 | Temp: 32.97 C[0m
+[0;32mI (521918) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (521918) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (521918) TAG: Temp1: 32.97 C, Temp2: 32.04 C, Temp3: 31.88 C[0m
+[0;32mI (521928) mqtt: Published telemetry ntc: {"temperature1": 32.97, "temperature2": 32.04, "temperature3": 31.88}[0m
+[0;32mI (522378) mqtt: MQTT_EVENT_PUBLISHED, msg_id=6117[0m
+[0;32mI (526928) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (526928) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (526928) NTC: ADC: 1745 | V: 1.406 | R: 7425.53 | Temp: 31.85 C[0m
+[0;32mI (526928) TAG: Temp1: 33.04 C, Temp2: 32.04 C, Temp3: 31.85 C[0m
+[0;32mI (527038) DISPLAY: OLED updated with temperatures: 33.04, 32.04, 31.85[0m
+[0;32mI (531938) NTC: ADC: 1695 | V: 1.366 | R: 7062.50 | Temp: 33.04 C[0m
+[0;32mI (531938) NTC: ADC: 1734 | V: 1.397 | R: 7344.35 | Temp: 32.11 C[0m
+[0;32mI (531938) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (531938) TAG: Temp1: 33.04 C, Temp2: 32.11 C, Temp3: 31.88 C[0m
+[0;32mI (531948) mqtt: Published telemetry ntc: {"temperature1": 33.04, "temperature2": 32.11, "temperature3": 31.88}[0m
+[0;32mI (532418) mqtt: MQTT_EVENT_PUBLISHED, msg_id=16675[0m
+[0;32mI (536948) NTC: ADC: 1700 | V: 1.370 | R: 7098.12 | Temp: 32.92 C[0m
+[0;32mI (536948) NTC: ADC: 1739 | V: 1.401 | R: 7381.15 | Temp: 31.99 C[0m
+[0;32mI (536948) NTC: ADC: 1747 | V: 1.408 | R: 7440.37 | Temp: 31.81 C[0m
+[0;32mI (536948) TAG: Temp1: 32.92 C, Temp2: 31.99 C, Temp3: 31.81 C[0m
+[0;32mI (537058) DISPLAY: OLED updated with temperatures: 32.92, 31.99, 31.81[0m
+[0;32mI (541958) NTC: ADC: 1706 | V: 1.375 | R: 7141.06 | Temp: 32.78 C[0m
+[0;32mI (541958) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (541958) NTC: ADC: 1750 | V: 1.410 | R: 7462.69 | Temp: 31.74 C[0m
+[0;32mI (541958) TAG: Temp1: 32.78 C, Temp2: 31.95 C, Temp3: 31.74 C[0m
+[0;32mI (541968) mqtt: Published telemetry ntc: {"temperature1": 32.78, "temperature2": 31.95, "temperature3": 31.74}[0m
+[0;32mI (542458) mqtt: MQTT_EVENT_PUBLISHED, msg_id=23097[0m

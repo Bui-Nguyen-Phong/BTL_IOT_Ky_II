@@ -1,0 +1,337 @@
+Command: /home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/phong/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/project_hoc_ki_2.elf /home/phong/esp/esp-idf/Bai_tap_lon_IoT/build/bootloader/bootloader.elf -m '/home/phong/.espressif/python_env/idf5.5_py3.10_env/bin/python' '/home/phong/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+��Ս���͙���ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6384
+load:0x40078000,len:15916
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.2 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Apr 10 2026 17:33:31[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=318c8h (202952) map[0m
+[0;32mI (156) esp_image: segment 1: paddr=000418f0 vaddr=3ffb0000 size=04324h ( 17188) load[0m
+[0;32mI (162) esp_image: segment 2: paddr=00045c1c vaddr=40080000 size=0a3fch ( 41980) load[0m
+[0;32mI (179) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=a0f38h (659256) map[0m
+[0;32mI (404) esp_image: segment 4: paddr=000f0f60 vaddr=4008a3fc size=0e66ch ( 58988) load[0m
+[0;32mI (427) esp_image: segment 5: paddr=000ff5d4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (440) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (440) boot: Disabling RNG early entropy source...[0m
+[0;32mI (450) cpu_start: Multicore app[0m
+[0;32mI (458) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (459) cpu_start: Pro cpu start user code[0m
+[0;32mI (459) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (461) app_init: Application information:[0m
+[0;32mI (464) app_init: Project name:     project_hoc_ki_2[0m
+[0;32mI (469) app_init: App version:      v5.5.2[0m
+[0;32mI (473) app_init: Compile time:     Apr 10 2026 17:32:59[0m
+[0;32mI (478) app_init: ELF file SHA256:  62a6d4027...[0m
+[0;32mI (482) app_init: ESP-IDF:          v5.5.2[0m
+[0;32mI (486) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (490) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (494) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (498) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (504) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (509) heap_init: At 3FFB9188 len 00026E78 (155 KiB): DRAM[0m
+[0;32mI (514) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (520) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (525) heap_init: At 40098A68 len 00007598 (29 KiB): IRAM[0m
+[0;32mI (532) spi_flash: detected chip: generic[0m
+[0;32mI (534) spi_flash: flash io: dio[0m
+[0;33mW (537) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (550) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (558) main_task: Started on CPU0[0m
+[0;32mI (568) main_task: Calling app_main()[0m
+[0;32mI (588) Main: NVS Flash initialized successfully[0m
+[0;32mI (588) Main: Queues created successfully[0m
+[0;32mI (588) wifi: ESP_WIFI_MODE_STA[0m
+[0;32mI (598) wifi:wifi driver task: 3ffc12a0, prio:23, stack:6656, core=0[0m
+[0;32mI (608) wifi:wifi firmware version: ee91c8c[0m
+[0;32mI (608) wifi:wifi certification version: v7.0[0m
+[0;32mI (608) wifi:config NVS flash: enabled[0m
+[0;32mI (608) wifi:config nano formatting: disabled[0m
+[0;32mI (608) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (618) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (618) wifi:Init management short buffer num: 32[0m
+[0;32mI (628) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (628) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (638) wifi:Init static rx buffer num: 10[0m
+[0;32mI (638) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (648) wifi_init: rx ba win: 6[0m
+[0;32mI (648) wifi_init: accept mbox: 6[0m
+[0;32mI (648) wifi_init: tcpip mbox: 32[0m
+[0;32mI (648) wifi_init: udp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp mbox: 6[0m
+[0;32mI (658) wifi_init: tcp tx win: 5760[0m
+[0;32mI (658) wifi_init: tcp rx win: 5760[0m
+[0;32mI (658) wifi_init: tcp mss: 1440[0m
+[0;32mI (668) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (668) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (678) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (758) wifi:mode : sta (b0:cb:d8:cf:43:a8)[0m
+[0;32mI (758) wifi:enable tsf[0m
+[0;32mI (768) wifi: wifi_init_sta finished.[0m
+[0;32mI (768) SSD1306: New i2c driver is used[0m
+[0;32mI (778) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (778) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (778) SSD1306: OLED configured successfully[0m
+[0;32mI (788) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (788) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (798) wifi:connected with TP-LINK_FFD6, aid = 3, channel 1, 40U, bssid = 30:fc:68:2b:ff:d6[0m
+[0;32mI (798) wifi:security: WPA2-PSK, phy: bgn, rssi: -55[0m
+[0;32mI (808) wifi:pm start, type: 1[0m
+
+[0;32mI (808) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (838) wifi:<ba-add>idx:0 (ifx:0, 30:fc:68:2b:ff:d6), tid:0, ssn:0, winSize:64[0m
+[0;32mI (878) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (888) DISPLAY: OLED initialized[0m
+[0;32mI (888) NTC: ADC: 1690 | V: 1.362 | R: 7027.03 | Temp: 33.16 C[0m
+[0;32mI (888) NTC: ADC: 1735 | V: 1.398 | R: 7351.69 | Temp: 32.09 C[0m
+[0;32mI (888) NTC: ADC: 1762 | V: 1.420 | R: 7552.51 | Temp: 31.45 C[0m
+[0;32mI (898) TAG: Temp1: 33.16 C, Temp2: 32.09 C, Temp3: 31.45 C[0m
+[1;31mE (908) mqtt_client: Client was not initialized[0m
+[0;32mI (908) mqtt: Published telemetry ntc: {"temperature1": 33.16, "temperature2": 32.09, "temperature3": 31.45}[0m
+[0;32mI (918) Main: Application started successfully[0m
+[0;32mI (918) main_task: Returned from app_main()[0m
+[0;32mI (1858) esp_netif_handlers: sta ip: 192.161.18.102, mask: 255.255.255.0, gw: 192.161.18.1[0m
+[0;32mI (1858) wifi: Da nhan IP:192.161.18.102[0m
+[0;32mI (1858) wifi: Co IP roi, bat dau ket noi MQTT lan dau tien...[0m
+[0;32mI (1858) mqtt: Device ID: sensor_CF43A8[0m
+[0;32mI (1868) mqtt: PUB topic: iot/sensor_CF43A8/temperature[0m
+[0;32mI (1868) mqtt: Other event id:7[0m
+[0;32mI (1888) wifi:<ba-add>idx:1 (ifx:0, 30:fc:68:2b:ff:d6), tid:6, ssn:0, winSize:64[0m
+[0;32mI (2718) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (4068) mqtt: MQTT_EVENT_CONNECTED[0m
+[1;31mE (4068) mqtt_client: Subscribe message cannot be created[0m
+[0;32mI (4068) mqtt: Subscribed to command topic: , msg_id=-1[0m
+[0;32mI (5908) NTC: ADC: 1711 | V: 1.379 | R: 7177.01 | Temp: 32.66 C[0m
+[0;32mI (5908) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (5908) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (5908) TAG: Temp1: 32.66 C, Temp2: 31.95 C, Temp3: 31.29 C[0m
+[0;32mI (6018) DISPLAY: OLED updated with temperatures: 32.66, 31.95, 31.29[0m
+[0;32mI (10918) NTC: ADC: 1716 | V: 1.383 | R: 7213.11 | Temp: 32.54 C[0m
+[0;32mI (10918) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (10918) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (10918) TAG: Temp1: 32.54 C, Temp2: 31.92 C, Temp3: 31.27 C[0m
+[0;32mI (10928) mqtt: Published telemetry ntc: {"temperature1": 32.54, "temperature2": 31.92, "temperature3": 31.27}[0m
+[0;32mI (11228) mqtt: MQTT_EVENT_PUBLISHED, msg_id=52418[0m
+[0;32mI (15928) NTC: ADC: 1641 | V: 1.322 | R: 6687.04 | Temp: 34.34 C[0m
+[0;32mI (15928) NTC: ADC: 1731 | V: 1.395 | R: 7322.33 | Temp: 32.18 C[0m
+[0;32mI (15928) NTC: ADC: 1758 | V: 1.417 | R: 7522.47 | Temp: 31.55 C[0m
+[0;32mI (15928) TAG: Temp1: 34.34 C, Temp2: 32.18 C, Temp3: 31.55 C[0m
+[0;32mI (16038) DISPLAY: OLED updated with temperatures: 34.34, 32.18, 31.55[0m
+[0;32mI (20938) NTC: ADC: 1594 | V: 1.285 | R: 6373.45 | Temp: 35.49 C[0m
+[0;32mI (20938) NTC: ADC: 1727 | V: 1.392 | R: 7293.07 | Temp: 32.28 C[0m
+[0;32mI (20938) NTC: ADC: 1758 | V: 1.417 | R: 7522.47 | Temp: 31.55 C[0m
+[0;32mI (20938) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (20938) Buzzle: Buzzle alert triggered![0m
+[0;32mI (20948) TAG: Temp1: 35.49 C, Temp2: 32.28 C, Temp3: 31.55 C[0m
+[0;32mI (20958) mqtt: Published telemetry ntc: {"temperature1": 35.49, "temperature2": 32.28, "temperature3": 31.55}[0m
+[0;32mI (21258) mqtt: MQTT_EVENT_PUBLISHED, msg_id=52493[0m
+[0;32mI (25958) NTC: ADC: 1563 | V: 1.260 | R: 6172.99 | Temp: 36.27 C[0m
+[0;32mI (25958) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (25958) NTC: ADC: 1763 | V: 1.421 | R: 7560.03 | Temp: 31.43 C[0m
+[0;32mI (25958) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (25958) Buzzle: Buzzle alert triggered![0m
+[0;32mI (25968) TAG: Temp1: 36.27 C, Temp2: 31.92 C, Temp3: 31.43 C[0m
+[0;32mI (26078) DISPLAY: OLED updated with temperatures: 36.27, 31.92, 31.43[0m
+[0;32mI (30978) NTC: ADC: 1584 | V: 1.276 | R: 6308.24 | Temp: 35.74 C[0m
+[0;32mI (30978) NTC: ADC: 1740 | V: 1.402 | R: 7388.54 | Temp: 31.97 C[0m
+[0;32mI (30978) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (30978) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (30978) Buzzle: Buzzle alert triggered![0m
+[0;32mI (30988) TAG: Temp1: 35.74 C, Temp2: 31.97 C, Temp3: 31.34 C[0m
+[0;32mI (30998) mqtt: Published telemetry ntc: {"temperature1": 35.74, "temperature2": 31.97, "temperature3": 31.34}[0m
+[0;32mI (31278) mqtt: MQTT_EVENT_PUBLISHED, msg_id=56256[0m
+[0;32mI (35998) NTC: ADC: 1598 | V: 1.288 | R: 6399.68 | Temp: 35.39 C[0m
+[0;32mI (35998) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (35998) NTC: ADC: 1768 | V: 1.425 | R: 7597.77 | Temp: 31.31 C[0m
+[0;32mI (35998) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (35998) Buzzle: Buzzle alert triggered![0m
+[0;32mI (36008) TAG: Temp1: 35.39 C, Temp2: 31.90 C, Temp3: 31.31 C[0m
+[0;32mI (36118) DISPLAY: OLED updated with temperatures: 35.39, 31.90, 31.31[0m
+[0;32mI (41018) NTC: ADC: 1562 | V: 1.259 | R: 6166.60 | Temp: 36.29 C[0m
+[0;32mI (41018) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (41018) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (41018) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (41018) Buzzle: Buzzle alert triggered![0m
+[0;32mI (41028) TAG: Temp1: 36.29 C, Temp2: 31.90 C, Temp3: 31.29 C[0m
+[0;32mI (41038) mqtt: Published telemetry ntc: {"temperature1": 36.29, "temperature2": 31.90, "temperature3": 31.29}[0m
+[0;32mI (41318) mqtt: MQTT_EVENT_PUBLISHED, msg_id=22284[0m
+[0;32mI (46038) NTC: ADC: 1562 | V: 1.259 | R: 6166.60 | Temp: 36.29 C[0m
+[0;32mI (46038) NTC: ADC: 1740 | V: 1.402 | R: 7388.54 | Temp: 31.97 C[0m
+[0;32mI (46038) NTC: ADC: 1773 | V: 1.429 | R: 7635.66 | Temp: 31.20 C[0m
+[0;32mI (46038) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (46038) Buzzle: Buzzle alert triggered![0m
+[0;32mI (46048) TAG: Temp1: 36.29 C, Temp2: 31.97 C, Temp3: 31.20 C[0m
+[0;32mI (46158) DISPLAY: OLED updated with temperatures: 36.29, 31.97, 31.20[0m
+[0;32mI (51058) NTC: ADC: 1576 | V: 1.270 | R: 6256.45 | Temp: 35.94 C[0m
+[0;32mI (51058) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (51058) NTC: ADC: 1773 | V: 1.429 | R: 7635.66 | Temp: 31.20 C[0m
+[0;32mI (51058) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (51058) Buzzle: Buzzle alert triggered![0m
+[0;32mI (51068) TAG: Temp1: 35.94 C, Temp2: 31.88 C, Temp3: 31.20 C[0m
+[0;32mI (51078) mqtt: Published telemetry ntc: {"temperature1": 35.94, "temperature2": 31.88, "temperature3": 31.20}[0m
+[0;32mI (51448) mqtt: MQTT_EVENT_PUBLISHED, msg_id=18263[0m
+[0;32mI (56078) NTC: ADC: 1591 | V: 1.282 | R: 6353.83 | Temp: 35.57 C[0m
+[0;32mI (56078) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (56078) NTC: ADC: 1771 | V: 1.427 | R: 7620.48 | Temp: 31.24 C[0m
+[0;32mI (56078) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (56078) Buzzle: Buzzle alert triggered![0m
+[0;32mI (56088) TAG: Temp1: 35.57 C, Temp2: 31.88 C, Temp3: 31.24 C[0m
+[0;32mI (56198) DISPLAY: OLED updated with temperatures: 35.57, 31.88, 31.24[0m
+[0;32mI (61098) NTC: ADC: 1609 | V: 1.297 | R: 6472.24 | Temp: 35.12 C[0m
+[0;32mI (61098) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (61098) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (61098) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (61098) Buzzle: Buzzle alert triggered![0m
+[0;32mI (61108) TAG: Temp1: 35.12 C, Temp2: 31.92 C, Temp3: 31.27 C[0m
+[0;32mI (61118) mqtt: Published telemetry ntc: {"temperature1": 35.12, "temperature2": 31.92, "temperature3": 31.27}[0m
+[0;32mI (61478) mqtt: MQTT_EVENT_PUBLISHED, msg_id=58218[0m
+[0;32mI (66118) NTC: ADC: 1631 | V: 1.314 | R: 6619.32 | Temp: 34.58 C[0m
+[0;32mI (66118) NTC: ADC: 1739 | V: 1.401 | R: 7381.15 | Temp: 31.99 C[0m
+[0;32mI (66118) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (66118) TAG: Temp1: 34.58 C, Temp2: 31.99 C, Temp3: 31.29 C[0m
+[0;32mI (66228) DISPLAY: OLED updated with temperatures: 34.58, 31.99, 31.29[0m
+[0;32mI (71128) NTC: ADC: 1615 | V: 1.301 | R: 6512.10 | Temp: 34.98 C[0m
+[0;32mI (71128) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (71128) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (71128) TAG: Temp1: 34.98 C, Temp2: 31.92 C, Temp3: 31.34 C[0m
+[0;32mI (71138) mqtt: Published telemetry ntc: {"temperature1": 34.98, "temperature2": 31.92, "temperature3": 31.34}[0m
+[0;32mI (71498) mqtt: MQTT_EVENT_PUBLISHED, msg_id=38536[0m
+[0;32mI (76138) NTC: ADC: 1635 | V: 1.318 | R: 6646.34 | Temp: 34.49 C[0m
+[0;32mI (76138) NTC: ADC: 1730 | V: 1.394 | R: 7315.01 | Temp: 32.21 C[0m
+[0;32mI (76138) NTC: ADC: 1758 | V: 1.417 | R: 7522.47 | Temp: 31.55 C[0m
+[0;32mI (76138) TAG: Temp1: 34.49 C, Temp2: 32.21 C, Temp3: 31.55 C[0m
+[0;32mI (76248) DISPLAY: OLED updated with temperatures: 34.49, 32.21, 31.55[0m
+[0;32mI (81148) NTC: ADC: 1648 | V: 1.328 | R: 6734.78 | Temp: 34.17 C[0m
+[0;32mI (81148) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (81148) NTC: ADC: 1771 | V: 1.427 | R: 7620.48 | Temp: 31.24 C[0m
+[0;32mI (81148) TAG: Temp1: 34.17 C, Temp2: 31.90 C, Temp3: 31.24 C[0m
+[0;32mI (81158) mqtt: Published telemetry ntc: {"temperature1": 34.17, "temperature2": 31.90, "temperature3": 31.24}[0m
+[0;32mI (86158) NTC: ADC: 1650 | V: 1.330 | R: 6748.47 | Temp: 34.12 C[0m
+[0;32mI (86158) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (86158) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (86158) TAG: Temp1: 34.12 C, Temp2: 31.88 C, Temp3: 31.27 C[0m
+[0;32mI (86268) DISPLAY: OLED updated with temperatures: 34.12, 31.88, 31.27[0m
+[0;32mI (91168) NTC: ADC: 1655 | V: 1.334 | R: 6782.79 | Temp: 34.00 C[0m
+[0;32mI (91168) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (91168) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (91168) TAG: Temp1: 34.00 C, Temp2: 31.95 C, Temp3: 31.27 C[0m
+[0;32mI (91178) mqtt: Published telemetry ntc: {"temperature1": 34.00, "temperature2": 31.95, "temperature3": 31.27}[0m
+[0;32mI (92578) mqtt: MQTT_EVENT_PUBLISHED, msg_id=26145[0m
+[0;32mI (96178) NTC: ADC: 1648 | V: 1.328 | R: 6734.78 | Temp: 34.17 C[0m
+[0;32mI (96178) NTC: ADC: 1743 | V: 1.405 | R: 7410.71 | Temp: 31.90 C[0m
+[0;32mI (96178) NTC: ADC: 1765 | V: 1.422 | R: 7575.11 | Temp: 31.38 C[0m
+[0;32mI (96178) TAG: Temp1: 34.17 C, Temp2: 31.90 C, Temp3: 31.38 C[0m
+[0;32mI (96288) DISPLAY: OLED updated with temperatures: 34.17, 31.90, 31.38[0m
+[0;32mI (101188) NTC: ADC: 1675 | V: 1.350 | R: 6921.49 | Temp: 33.52 C[0m
+[0;32mI (101188) NTC: ADC: 1740 | V: 1.402 | R: 7388.54 | Temp: 31.97 C[0m
+[0;32mI (101188) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (101188) TAG: Temp1: 33.52 C, Temp2: 31.97 C, Temp3: 31.29 C[0m
+[0;32mI (101198) mqtt: Published telemetry ntc: {"temperature1": 33.52, "temperature2": 31.97, "temperature3": 31.29}[0m
+[0;32mI (106198) NTC: ADC: 1678 | V: 1.352 | R: 6942.49 | Temp: 33.44 C[0m
+[0;32mI (106198) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (106198) NTC: ADC: 1771 | V: 1.427 | R: 7620.48 | Temp: 31.24 C[0m
+[0;32mI (106198) TAG: Temp1: 33.44 C, Temp2: 31.95 C, Temp3: 31.24 C[0m
+[0;32mI (106308) DISPLAY: OLED updated with temperatures: 33.44, 31.95, 31.24[0m
+[0;32mI (110098) mqtt: MQTT_EVENT_PUBLISHED, msg_id=4449[0m
+[0;32mI (110598) mqtt: MQTT_EVENT_PUBLISHED, msg_id=14932[0m
+[0;32mI (111208) NTC: ADC: 1681 | V: 1.355 | R: 6963.55 | Temp: 33.37 C[0m
+[0;32mI (111208) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (111208) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (111208) TAG: Temp1: 33.37 C, Temp2: 31.92 C, Temp3: 31.27 C[0m
+[0;32mI (111218) mqtt: Published telemetry ntc: {"temperature1": 33.37, "temperature2": 31.92, "temperature3": 31.27}[0m
+[0;32mI (111518) mqtt: MQTT_EVENT_PUBLISHED, msg_id=14226[0m
+[0;32mI (116218) NTC: ADC: 1686 | V: 1.359 | R: 6998.75 | Temp: 33.25 C[0m
+[0;32mI (116218) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (116218) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (116218) TAG: Temp1: 33.25 C, Temp2: 31.88 C, Temp3: 31.29 C[0m
+[0;32mI (116328) DISPLAY: OLED updated with temperatures: 33.25, 31.88, 31.29[0m
+[0;32mI (121228) NTC: ADC: 1654 | V: 1.333 | R: 6775.91 | Temp: 34.02 C[0m
+[0;32mI (121228) NTC: ADC: 1732 | V: 1.396 | R: 7329.67 | Temp: 32.16 C[0m
+[0;32mI (121228) NTC: ADC: 1760 | V: 1.418 | R: 7537.47 | Temp: 31.50 C[0m
+[0;32mI (121228) TAG: Temp1: 34.02 C, Temp2: 32.16 C, Temp3: 31.50 C[0m
+[0;32mI (121238) mqtt: Published telemetry ntc: {"temperature1": 34.02, "temperature2": 32.16, "temperature3": 31.50}[0m
+[0;32mI (121538) mqtt: MQTT_EVENT_PUBLISHED, msg_id=17396[0m
+[0;32mI (126238) NTC: ADC: 1602 | V: 1.291 | R: 6425.99 | Temp: 35.30 C[0m
+[0;32mI (126238) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (126238) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (126238) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (126238) Buzzle: Buzzle alert triggered![0m
+[0;32mI (126248) TAG: Temp1: 35.30 C, Temp2: 31.95 C, Temp3: 31.34 C[0m
+[0;32mI (126358) DISPLAY: OLED updated with temperatures: 35.30, 31.95, 31.34[0m
+[0;32mI (131258) NTC: ADC: 1535 | V: 1.237 | R: 5996.09 | Temp: 36.97 C[0m
+[0;32mI (131258) NTC: ADC: 1737 | V: 1.400 | R: 7366.41 | Temp: 32.04 C[0m
+[0;32mI (131258) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (131258) Buzzle: Buzzle alert triggered![0m
+[0;32mI (131258) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (131268) TAG: Temp1: 36.97 C, Temp2: 32.04 C, Temp3: 31.29 C[0m
+[0;32mI (131278) mqtt: Published telemetry ntc: {"temperature1": 36.97, "temperature2": 32.04, "temperature3": 31.29}[0m
+[0;32mI (131568) mqtt: MQTT_EVENT_PUBLISHED, msg_id=49002[0m
+[0;32mI (136278) NTC: ADC: 1557 | V: 1.255 | R: 6134.75 | Temp: 36.42 C[0m
+[0;32mI (136278) NTC: ADC: 1739 | V: 1.401 | R: 7381.15 | Temp: 31.99 C[0m
+[0;32mI (136278) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (136278) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (136278) Buzzle: Buzzle alert triggered![0m
+[0;32mI (136288) TAG: Temp1: 36.42 C, Temp2: 31.99 C, Temp3: 31.34 C[0m
+[0;32mI (136398) DISPLAY: OLED updated with temperatures: 36.42, 31.99, 31.34[0m
+[0;32mI (141298) NTC: ADC: 1576 | V: 1.270 | R: 6256.45 | Temp: 35.94 C[0m
+[0;32mI (141298) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (141298) NTC: ADC: 1769 | V: 1.426 | R: 7605.33 | Temp: 31.29 C[0m
+[0;32mI (141298) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (141298) Buzzle: Buzzle alert triggered![0m
+[0;32mI (141308) TAG: Temp1: 35.94 C, Temp2: 31.95 C, Temp3: 31.29 C[0m
+[0;32mI (141318) mqtt: Published telemetry ntc: {"temperature1": 35.94, "temperature2": 31.95, "temperature3": 31.29}[0m
+[0;32mI (141598) mqtt: MQTT_EVENT_PUBLISHED, msg_id=60921[0m
+[0;32mI (146318) NTC: ADC: 1598 | V: 1.288 | R: 6399.68 | Temp: 35.39 C[0m
+[0;32mI (146318) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (146318) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (146318) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (146318) Buzzle: Buzzle alert triggered![0m
+[0;32mI (146328) TAG: Temp1: 35.39 C, Temp2: 31.95 C, Temp3: 31.27 C[0m
+[0;32mI (146438) DISPLAY: OLED updated with temperatures: 35.39, 31.95, 31.27[0m
+[0;32mI (151338) NTC: ADC: 1595 | V: 1.285 | R: 6380.00 | Temp: 35.47 C[0m
+[0;32mI (151338) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (151338) NTC: ADC: 1766 | V: 1.423 | R: 7582.65 | Temp: 31.36 C[0m
+[0;32mI (151338) NTC: Temperature threshold exceeded! Alert signal sent to buzzle.[0m
+[0;32mI (151338) Buzzle: Buzzle alert triggered![0m
+[0;32mI (151348) TAG: Temp1: 35.47 C, Temp2: 31.95 C, Temp3: 31.36 C[0m
+[0;32mI (151358) mqtt: Published telemetry ntc: {"temperature1": 35.47, "temperature2": 31.95, "temperature3": 31.36}[0m
+[0;32mI (151638) mqtt: MQTT_EVENT_PUBLISHED, msg_id=17040[0m
+[0;32mI (156358) NTC: ADC: 1619 | V: 1.305 | R: 6538.77 | Temp: 34.88 C[0m
+[0;32mI (156358) NTC: ADC: 1738 | V: 1.401 | R: 7373.78 | Temp: 32.02 C[0m
+[0;32mI (156358) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (156358) TAG: Temp1: 34.88 C, Temp2: 32.02 C, Temp3: 31.34 C[0m
+[0;32mI (156468) DISPLAY: OLED updated with temperatures: 34.88, 32.02, 31.34[0m
+[0;32mI (161368) NTC: ADC: 1617 | V: 1.303 | R: 6525.42 | Temp: 34.93 C[0m
+[0;32mI (161368) NTC: ADC: 1741 | V: 1.403 | R: 7395.92 | Temp: 31.95 C[0m
+[0;32mI (161368) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (161368) TAG: Temp1: 34.93 C, Temp2: 31.95 C, Temp3: 31.27 C[0m
+[0;32mI (161378) mqtt: Published telemetry ntc: {"temperature1": 34.93, "temperature2": 31.95, "temperature3": 31.27}[0m
+[0;32mI (161658) mqtt: MQTT_EVENT_PUBLISHED, msg_id=42771[0m
+[0;32mI (166378) NTC: ADC: 1648 | V: 1.328 | R: 6734.78 | Temp: 34.17 C[0m
+[0;32mI (166378) NTC: ADC: 1744 | V: 1.405 | R: 7418.12 | Temp: 31.88 C[0m
+[0;32mI (166378) NTC: ADC: 1767 | V: 1.424 | R: 7590.21 | Temp: 31.34 C[0m
+[0;32mI (166378) TAG: Temp1: 34.17 C, Temp2: 31.88 C, Temp3: 31.34 C[0m
+[0;32mI (166488) DISPLAY: OLED updated with temperatures: 34.17, 31.88, 31.34[0m
+[0;32mI (171388) NTC: ADC: 1648 | V: 1.328 | R: 6734.78 | Temp: 34.17 C[0m
+[0;32mI (171388) NTC: ADC: 1742 | V: 1.404 | R: 7403.31 | Temp: 31.92 C[0m
+[0;32mI (171388) NTC: ADC: 1770 | V: 1.426 | R: 7612.90 | Temp: 31.27 C[0m
+[0;32mI (171388) TAG: Temp1: 34.17 C, Temp2: 31.92 C, Temp3: 31.27 C[0m
+[0;32mI (171398) mqtt: Published telemetry ntc: {"temperature1": 34.17, "temperature2": 31.92, "temperature3": 31.27}[0m
+[0;32mI (171688) mqtt: MQTT_EVENT_PUBLISHED, msg_id=7155[0m
